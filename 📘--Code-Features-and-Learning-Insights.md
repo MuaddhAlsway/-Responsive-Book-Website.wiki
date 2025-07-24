@@ -1,4 +1,4 @@
-# Behind the Code: Features and Lessons Learn
+# Behind the Code: Features and Lessons Learned
 
 This JavaScript code snippet organizes interactive and UI-enhancing features for a modern, responsive book website. Here’s a breakdown of each component and the concepts you can learn from studying or adapting this code:
 
